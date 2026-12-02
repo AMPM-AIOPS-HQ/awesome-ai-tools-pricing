@@ -1,16 +1,16 @@
 {
  "dataset": "ai-tools",
  "title": "AI Tools Pricing & Free Tiers",
- "generated_at": "2026-11-23T04:00:06+08:00",
+ "generated_at": "2026-11-24T04:00:05+08:00",
  "source": "https://ampm-aiops.com",
  "methodology": "https://ampm-aiops.com/methodology/",
  "license": "CC BY-SA 4.0 — attribution required: AMPM-AIOPS 問問貓 (ampm-aiops.com)",
  "disclaimer": "Prices, fees and free-tier limits change without notice. Figures are snapshots as of each row's last_verified date — always confirm against the official page before relying on a figure.",
- "row_count": 338,
+ "row_count": 357,
  "excluded_below_threshold": 0,
  "threshold": "rows must have last_verified and an official source URL",
  "last_verified_max": "2026-11-23",
- "tool_count": 338,
+ "tool_count": 357,
  "tools": [
   {
    "slug": "adobe-firefly",
@@ -384,6 +384,24 @@
    "ampm_ref": "AMPM-c9cf0740d4"
   },
   {
+   "slug": "wp-beaver-builder",
+   "name": "Beaver Builder",
+   "vendor": "Fast Line Media",
+   "category": [
+    "appbuilder"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "WordPress.org 官方目錄提供 Beaver Builder Lite 免費版",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 89,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-23",
+   "source_url": "https://www.wpbeaverbuilder.com/pricing/",
+   "tool_page": "https://ampm-aiops.com/tools/wp-beaver-builder/",
+   "ampm_ref": "AMPM-67bfc7696a"
+  },
+  {
    "slug": "beehiiv-ai",
    "name": "beehiiv",
    "vendor": "beehiiv Inc.",
@@ -589,6 +607,24 @@
    "ampm_ref": "AMPM-d3723114bb"
   },
   {
+   "slug": "buildkite",
+   "name": "Buildkite",
+   "vendor": "Buildkite Pty Ltd",
+   "category": [
+    "coding"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "Free 方案：最多 5 位活躍使用者、10 個並行任務、每月 2,000 分鐘 Linux AMD64 vCPU 算力、每月 25 萬次測試執行、50GB 產物存儲與 250GB…",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 30,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-23",
+   "source_url": "https://buildkite.com/pricing/",
+   "tool_page": "https://ampm-aiops.com/tools/buildkite/",
+   "ampm_ref": "AMPM-6109b03bc5"
+  },
+  {
    "slug": "buzzabout",
    "name": "buzzabout",
    "vendor": "buzzabout",
@@ -661,6 +697,24 @@
    "source_url": "https://canarymail.io/pricing",
    "tool_page": "https://ampm-aiops.com/tools/canary-mail/",
    "ampm_ref": "AMPM-a8011222a3"
+  },
+  {
+   "slug": "canirank",
+   "name": "CanIRank",
+   "vendor": "CanIRank",
+   "category": [
+    "marketing"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "Free Preview 方案免費，包含 1 個網站、每種報告類型各建立 1 份、限量內容點子與排名追蹤預覽",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 49,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-23",
+   "source_url": "https://www.canirank.com/upgrade",
+   "tool_page": "https://ampm-aiops.com/tools/canirank/",
+   "ampm_ref": "AMPM-1a2489b1ae"
   },
   {
    "slug": "canva-ai",
@@ -1166,6 +1220,25 @@
    "ampm_ref": "AMPM-58e5c8d6ad"
   },
   {
+   "slug": "craft",
+   "name": "Craft",
+   "vendor": "Luki Labs",
+   "category": [
+    "productivity",
+    "writing"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "Starter 免費方案：最多 1,500 個內容區塊 、1 GB 雲端儲存空間、單檔上傳上限 25 MB、7 天版本歷史紀錄、15 點 AI 額度",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 6,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-23",
+   "source_url": "https://www.craft.do/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/craft/",
+   "ampm_ref": "AMPM-bdc5ad0ea3"
+  },
+  {
    "slug": "createos-sandbox",
    "name": "CreateOS Sandbox",
    "vendor": "CreateOS",
@@ -1589,6 +1662,24 @@
    "source_url": "https://fathom.ai/pricing",
    "tool_page": "https://ampm-aiops.com/tools/fathom/",
    "ampm_ref": "AMPM-0146ba6641"
+  },
+  {
+   "slug": "feedhive",
+   "name": "FeedHive",
+   "vendor": "FeedHive ApS",
+   "category": [
+    "marketing"
+   ],
+   "free_tier": false,
+   "free_tier_summary": "無永久免費方案，提供 7 天全功能免費試用",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 19,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-23",
+   "source_url": "https://www.feedhive.com/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/feedhive/",
+   "ampm_ref": "AMPM-84edb0b367"
   },
   {
    "slug": "fellow",
@@ -2019,6 +2110,25 @@
    "ampm_ref": "AMPM-0cb1c862e1"
   },
   {
+   "slug": "gladia",
+   "name": "Gladia",
+   "vendor": "Gladia",
+   "category": [
+    "voice",
+    "api"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "新註冊帳號贈送 €50 免費額度，或每月 10 小時基礎免費試用額度",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 0.17,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-23",
+   "source_url": "https://www.gladia.io/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/gladia/",
+   "ampm_ref": "AMPM-57016a6c4f"
+  },
+  {
    "slug": "glaze",
    "name": "Glaze by Raycast",
    "vendor": "Raycast",
@@ -2223,6 +2333,25 @@
    "source_url": "https://console.groq.com/docs/models",
    "tool_page": "https://ampm-aiops.com/tools/groq/",
    "ampm_ref": "AMPM-bd19010d6a"
+  },
+  {
+   "slug": "guidde",
+   "name": "Guidde",
+   "vendor": "Guidde, Inc.",
+   "category": [
+    "video",
+    "productivity"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "Free 方案：每個工作區最多建立 25 部教學影片，支援網頁操作錄製與自錄旁白，具備 Guidde 浮水印，僅限連結分享無法匯出檔案",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 29,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-23",
+   "source_url": "https://www.guidde.com/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/guidde/",
+   "ampm_ref": "AMPM-3a0509541a"
   },
   {
    "slug": "gushwork",
@@ -2691,6 +2820,25 @@
    "ampm_ref": "AMPM-508c90c1a5"
   },
   {
+   "slug": "kittl",
+   "name": "Kittl",
+   "vendor": "Kittl",
+   "category": [
+    "image",
+    "marketing"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "最多 5 個專案、500MB 空間、註冊贈送 100 點單次 AI Token，輸出限制 800px  且僅限個人非商業用途",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 15,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-23",
+   "source_url": "https://www.kittl.com/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/kittl/",
+   "ampm_ref": "AMPM-33d8b7da78"
+  },
+  {
    "slug": "klaviyo",
    "name": "Klaviyo",
    "vendor": "Klaviyo",
@@ -2744,6 +2892,25 @@
    "source_url": "https://koala.sh/pricing",
    "tool_page": "https://ampm-aiops.com/tools/koala-ai/",
    "ampm_ref": "AMPM-8aefed0a82"
+  },
+  {
+   "slug": "kong-konnect",
+   "name": "Kong Konnect",
+   "vendor": "Kong Inc.",
+   "category": [
+    "api",
+    "coding"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "提供 30 天全功能免費試用",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 25,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-23",
+   "source_url": "https://konghq.com/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/kong-konnect/",
+   "ampm_ref": "AMPM-f2969a19ab"
   },
   {
    "slug": "krisp",
@@ -3193,6 +3360,25 @@
    "ampm_ref": "AMPM-8452de2f15"
   },
   {
+   "slug": "mendix",
+   "name": "Mendix",
+   "vendor": "Siemens (Mendix)",
+   "category": [
+    "appbuilder",
+    "coding"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "Free 方案可無限期使用視覺化開發環境進行輕量原型設計，支援測試環境多人協作，但免費應用程式在閒置數小時後會自動休眠，不包含正式生產環境發布",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 1090,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-23",
+   "source_url": "https://www.mendix.com/pricing/",
+   "tool_page": "https://ampm-aiops.com/tools/mendix/",
+   "ampm_ref": "AMPM-106f612414"
+  },
+  {
    "slug": "meshy",
    "name": "Meshy",
    "vendor": "Meshy",
@@ -3259,7 +3445,7 @@
    "cheapest_paid_usd_per_month": 7.5,
    "cheapest_paid_twd_per_month": null,
    "commercial_use": "unknown",
-   "last_verified": "2026-10-24",
+   "last_verified": "2026-11-23",
    "source_url": "https://www.mindmeister.com/pricing",
    "tool_page": "https://ampm-aiops.com/tools/mindmeister/",
    "ampm_ref": "AMPM-db7b894c00"
@@ -4048,6 +4234,42 @@
    "ampm_ref": "AMPM-19e9e656a7"
   },
   {
+   "slug": "pitch",
+   "name": "Pitch",
+   "vendor": "Pitch Software GmbH",
+   "category": [
+    "productivity"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "永久免費方案：支援最多 5 位成員協作、不限簡報數量、2 位外部訪客與 10GB 儲存空間；註冊贈送一次性 500 點 AI 額度，匯出 PDF 與嵌入包含 Pitch 浮水印",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 12,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-22",
+   "source_url": "https://pitch.com/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/pitch/",
+   "ampm_ref": "AMPM-d558d5ee89"
+  },
+  {
+   "slug": "pixelbin",
+   "name": "PixelBin",
+   "vendor": "Fynd (Reliance Retail)",
+   "category": [
+    "image"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "註冊即贈送 10 點免費額度",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 15,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-23",
+   "source_url": "https://www.pixelbin.io/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/pixelbin/",
+   "ampm_ref": "AMPM-7cb6c67b9c"
+  },
+  {
    "slug": "pixelcut",
    "name": "Pixelcut",
    "vendor": "Pixelcut",
@@ -4268,6 +4490,25 @@
    "ampm_ref": "AMPM-f904e747ae"
   },
   {
+   "slug": "pulumi",
+   "name": "Pulumi",
+   "vendor": "Pulumi Corporation",
+   "category": [
+    "coding",
+    "agent"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "Free 方案支援 1 位使用者，包含 IaC 狀態管理、Pulumi Deployments、基本 Pulumi ESC、無限專案與環境、每月最多 500 分鐘工作流程時間",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 40,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-23",
+   "source_url": "https://www.pulumi.com/pricing/",
+   "tool_page": "https://ampm-aiops.com/tools/pulumi/",
+   "ampm_ref": "AMPM-d75ed94287"
+  },
+  {
    "slug": "quillbot",
    "name": "QuillBot",
    "vendor": "Learneo, Inc.（前 Course Hero 集團）",
@@ -4303,6 +4544,24 @@
    "source_url": "https://railway.com/pricing",
    "tool_page": "https://ampm-aiops.com/tools/railway/",
    "ampm_ref": "AMPM-61f0ce1743"
+  },
+  {
+   "slug": "raygun",
+   "name": "Raygun",
+   "vendor": "Raygun",
+   "category": [
+    "coding"
+   ],
+   "free_tier": false,
+   "free_tier_summary": "無常態免費方案；提供 14 天完整功能免費試用",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 60,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-23",
+   "source_url": "https://raygun.com/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/raygun/",
+   "ampm_ref": "AMPM-a1675da62b"
   },
   {
    "slug": "read-ai",
@@ -4662,6 +4921,25 @@
    "ampm_ref": "AMPM-e14df070c9"
   },
   {
+   "slug": "rosebud-ai",
+   "name": "Rosebud AI",
+   "vendor": "Rosebud AI",
+   "category": [
+    "coding",
+    "appbuilder"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "Newbie 免費方案每週發放 8,000 點生成點數，支援公開分享與社群 Remix，不可商用",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 15,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-23",
+   "source_url": "https://rosebud.ai/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/rosebud-ai/",
+   "ampm_ref": "AMPM-77fd70858d"
+  },
+  {
    "slug": "runable",
    "name": "Runable",
    "vendor": "Runable",
@@ -4715,6 +4993,25 @@
    "source_url": "https://rytr.me/pricing",
    "tool_page": "https://ampm-aiops.com/tools/rytr/",
    "ampm_ref": "AMPM-9c17749a75"
+  },
+  {
+   "slug": "saleshandy",
+   "name": "Saleshandy",
+   "vendor": "Ikigai Infotech LLP",
+   "category": [
+    "marketing",
+    "agent"
+   ],
+   "free_tier": false,
+   "free_tier_summary": "無永久免費方案",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 41,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-23",
+   "source_url": "https://www.saleshandy.com/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/saleshandy/",
+   "ampm_ref": "AMPM-e04ce16966"
   },
   {
    "slug": "sandbase-cli",
@@ -5145,6 +5442,24 @@
    "ampm_ref": "AMPM-489da0c493"
   },
   {
+   "slug": "ssemble",
+   "name": "Ssemble",
+   "vendor": "Ssemble Inc.",
+   "category": [
+    "video"
+   ],
+   "free_tier": false,
+   "free_tier_summary": "無永久免費方案；僅支援註冊後體驗展示專案",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 15,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-23",
+   "source_url": "https://www.ssemble.com/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/ssemble/",
+   "ampm_ref": "AMPM-5078580c70"
+  },
+  {
    "slug": "stable-diffusion",
    "name": "Stable Diffusion",
    "vendor": "Stability AI",
@@ -5500,6 +5815,24 @@
    "ampm_ref": "AMPM-4d1b80e0f8"
   },
   {
+   "slug": "timely",
+   "name": "Timely",
+   "vendor": "Memory AS",
+   "category": [
+    "productivity"
+   ],
+   "free_tier": false,
+   "free_tier_summary": "無永久免費方案，僅提供 14 天全功能免費試用",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 11,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-23",
+   "source_url": "https://www.timely.com/pricing/",
+   "tool_page": "https://ampm-aiops.com/tools/timely/",
+   "ampm_ref": "AMPM-ba61f30c08"
+  },
+  {
    "slug": "together-ai",
    "name": "Together AI",
    "vendor": "Together AI",
@@ -5608,6 +5941,25 @@
    "source_url": "https://www.travis-ci.com/pricing/",
    "tool_page": "https://ampm-aiops.com/tools/travis-ci/",
    "ampm_ref": "AMPM-2588daa941"
+  },
+  {
+   "slug": "tweet-hunter",
+   "name": "Tweet Hunter",
+   "vendor": "lempire",
+   "category": [
+    "marketing",
+    "writing"
+   ],
+   "free_tier": false,
+   "free_tier_summary": "無免費方案，僅提供 7 天免費試用",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 29,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-11-22",
+   "source_url": "https://tweethunter.io/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/tweet-hunter/",
+   "ampm_ref": "AMPM-688df8d5a7"
   },
   {
    "slug": "typecast",
