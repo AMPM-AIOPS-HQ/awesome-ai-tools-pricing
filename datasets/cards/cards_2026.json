@@ -1,7 +1,7 @@
 {
  "dataset": "cards",
  "title": "Taiwan Credit Cards",
- "generated_at": "2026-11-24T04:00:05+08:00",
+ "generated_at": "2026-12-02T09:20:48+08:00",
  "source": "https://money.ampm-aiops.com/",
  "methodology": "https://ampm-aiops.com/methodology/",
  "license": "CC BY-SA 4.0 — attribution required: AMPM-AIOPS 問問貓 (ampm-aiops.com)",
@@ -9,7 +9,7 @@
  "row_count": 179,
  "excluded_below_threshold": 13,
  "threshold": "rows must have last_verified and an official source URL",
- "last_verified_max": "2026-11-15",
+ "last_verified_max": "2026-12-02",
  "rows": [
   {
    "slug": "scsb-simple-plus",
@@ -1840,7 +1840,7 @@
    "revolving_rate": "5.88%～15%（依玉山銀行電腦評等而訂，官方頁面標示基準日 2015-09-01）",
    "cash_advance_fee": "預借現金金額×3.5%＋(新臺幣150元／5美元／550日圓／4歐元)",
    "source_url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/u-bear",
-   "last_verified": "2026-09-25",
+   "last_verified": "2026-12-02",
    "page_url": "https://money.ampm-aiops.com/items/esun-ubear/",
    "ampm_ref": "AMPM-b1faeeb557"
   },
