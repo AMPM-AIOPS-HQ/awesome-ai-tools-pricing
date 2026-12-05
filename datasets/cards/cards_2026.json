@@ -1,7 +1,7 @@
 {
  "dataset": "cards",
  "title": "Taiwan Credit Cards",
- "generated_at": "2026-12-05T21:41:02+08:00",
+ "generated_at": "2026-12-06T04:00:05+08:00",
  "source": "https://money.ampm-aiops.com/",
  "methodology": "https://ampm-aiops.com/methodology/",
  "license": "CC BY-SA 4.0 — attribution required: AMPM-AIOPS 問問貓 (ampm-aiops.com)",
@@ -9,7 +9,7 @@
  "row_count": 179,
  "excluded_below_threshold": 13,
  "threshold": "rows must have last_verified and an official source URL",
- "last_verified_max": "2026-12-02",
+ "last_verified_max": "2026-12-05",
  "rows": [
   {
    "slug": "scsb-simple-plus",
@@ -1190,7 +1190,7 @@
    "revolving_rate": "6.75%~15%（依本行信用評分制度定期評估，循環利率基準日 104 年 9 月 1 日）",
    "cash_advance_fee": "預借現金金額 ×3% ＋ 新臺幣 150 元或美元 5 元",
    "source_url": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/world",
-   "last_verified": "2026-08-30",
+   "last_verified": "2026-12-05",
    "page_url": "https://money.ampm-aiops.com/items/cathay-world/",
    "ampm_ref": "AMPM-7db2f18468"
   },
@@ -1268,7 +1268,7 @@
    "revolving_rate": "6.75%~15%（依本行信用評分制度定期評估，循環利率基準日 104 年 9 月 1 日）",
    "cash_advance_fee": "預借現金金額 ×3% ＋ 新臺幣 150 元或美元 5 元",
    "source_url": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/dual-currency",
-   "last_verified": "2026-08-30",
+   "last_verified": "2026-12-05",
    "page_url": "https://money.ampm-aiops.com/items/cathay-dual-currency/",
    "ampm_ref": "AMPM-8bbec500d3"
   },
@@ -2087,7 +2087,7 @@
    "revolving_rate": "5%~15%（依個人信用狀況分級，循環利率基準日 104 年 9 月 1 日）",
    "cash_advance_fee": "每筆 預借現金金額×3.5% ＋ 新臺幣100元",
    "source_url": "https://card.ubot.com.tw/Card?category=%E9%8A%80%E8%A1%8C%E5%8D%A1",
-   "last_verified": "2026-10-09",
+   "last_verified": "2026-12-05",
    "page_url": "https://money.ampm-aiops.com/items/ubot-happy-m/",
    "ampm_ref": "AMPM-5a7638fcf7"
   },

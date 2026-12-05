@@ -35,13 +35,13 @@ Independent publications that list pages of this project as a source. Each link 
 
 | Publication | Date | Article | Cites our page | Link last confirmed |
 |---|---|---|---|---|
-| Hakky Handbook (Japan) | 2026-11-05 | [civitai商用利用の判断基準: 用途別に確認する5つの権限](https://book.st-hakky.com/data-science/civitai-commercial-use-2025-guide) | [Civitai pricing (JA)](https://ampm-aiops.com/ja/tools/civitai/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | 2026-12-05 |
-| Hakky Handbook (Japan) | 2026-11-04 | [Groq LPU技術解説: 25倍速の根拠とGroqCloud導入条件](https://book.st-hakky.com/data-science/groq-database-query-evolution) | [Groq FAQ 2026](https://ampm-aiops.com/en/guides/groq-faq-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | 2026-12-05 |
-| AiToolMap (—) | 2026-10-16 | [Glaze by Raycast Review, Pricing & Features](https://aitoolmap.org/tools/glaze-by-raycast/) | [Aider vs Glaze](https://ampm-aiops.com/en/compare/aider-vs-glaze/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | 2026-12-05 |
-| Fanavarikade (Iran) | 2026-10-11 | [Suno Speech چیست؟ صدای گوینده و موسیقی متن در یک ترک](https://fanavarikade.com/fa/news/suno-speech-chist) | [Suno guide 2026](https://ampm-aiops.com/en/guides/suno-special-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | 2026-12-05 |
+| Hakky Handbook (Japan) | 2026-11-05 | [civitai商用利用の判断基準: 用途別に確認する5つの権限](https://book.st-hakky.com/data-science/civitai-commercial-use-2025-guide) | [Civitai pricing (JA)](https://ampm-aiops.com/ja/tools/civitai/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | 2026-12-06 |
+| Hakky Handbook (Japan) | 2026-11-04 | [Groq LPU技術解説: 25倍速の根拠とGroqCloud導入条件](https://book.st-hakky.com/data-science/groq-database-query-evolution) | [Groq FAQ 2026](https://ampm-aiops.com/en/guides/groq-faq-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | 2026-12-06 |
+| AiToolMap (—) | 2026-10-16 | [Glaze by Raycast Review, Pricing & Features](https://aitoolmap.org/tools/glaze-by-raycast/) | [Aider vs Glaze](https://ampm-aiops.com/en/compare/aider-vs-glaze/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | 2026-12-06 |
+| Fanavarikade (Iran) | 2026-10-11 | [Suno Speech چیست؟ صدای گوینده و موسیقی متن در یک ترک](https://fanavarikade.com/fa/news/suno-speech-chist) | [Suno guide 2026](https://ampm-aiops.com/en/guides/suno-special-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | 2026-12-06 |
 | Essentras AI Check (—) | 2026-10-04 | [Does AI recommend AetherCut?](https://essentras.com/ai-check/b/aethercut) | [CapCut AI plans: free vs Pro](https://ampm-aiops.com/en/guides/capcut-ai-plans-free-vs-pro-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | 2026-12-02 |
-| Brief IA (France) | 2026-09-08 | [Mistral AI structure l'industrie européenne de l'IA en 2026](https://www.briefia.fr/blog/comment-mistral-ai-redefine-industrie-2026) | [Mistral AI pricing](https://ampm-aiops.com/tools/mistral/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | 2026-12-05 |
-| Brief IA (France) | 2026-09-02 | [5 outils de maquettes IA pour gagner du temps en 2026](https://www.briefia.fr/blog/outils-maquettes-ia-2026) | [Framer pricing](https://ampm-aiops.com/en/tools/framer/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | 2026-12-05 |
+| Brief IA (France) | 2026-09-08 | [Mistral AI structure l'industrie européenne de l'IA en 2026](https://www.briefia.fr/blog/comment-mistral-ai-redefine-industrie-2026) | [Mistral AI pricing](https://ampm-aiops.com/tools/mistral/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | 2026-12-06 |
+| Brief IA (France) | 2026-09-02 | [5 outils de maquettes IA pour gagner du temps en 2026](https://www.briefia.fr/blog/outils-maquettes-ia-2026) | [Framer pricing](https://ampm-aiops.com/en/tools/framer/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | 2026-12-06 |
 
 > 外部引用：以上媒體把本專案頁面列為資料來源；每次匯出都回原文確認連結仍在，不在就自動撤下。
 
@@ -65,7 +65,7 @@ Not included, by design: partner / referral tracking links, internal verificatio
 | | |
 | :--- | :--- |
 | Rows published | **414** (below public threshold, not exported: 0) |
-| Last verified (newest row) | **2026-12-05** |
+| Last verified (newest row) | **2026-12-06** |
 | Files | [`data/ai_tools_2026.json`](./data/ai_tools_2026.json) · [`data/ai_tools_2026.csv`](./data/ai_tools_2026.csv) |
 | Browse online | [ampm-aiops.com](https://ampm-aiops.com/free/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) |
 | How rows are verified | [ampm-aiops.com/methodology/](https://ampm-aiops.com/methodology/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) |
@@ -73,15 +73,15 @@ Not included, by design: partner / referral tracking links, internal verificatio
 | name | category | free_tier_summary | cheapest_paid_usd_per_month | commercial_use | source_url | last_verified |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Adobe Firefly](https://ampm-aiops.com/tools/adobe-firefly/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | image | 免費版：官網FAQ現行文案已改稱「free daily generations」，惟未提供每日具體上限數字；合作夥伴模型扣點規則沿用原方案點數 | 9.99 | unknown | [official](https://firefly.adobe.com/plans) | 2026-11-27 |
-| [Agorapulse](https://ampm-aiops.com/tools/agorapulse/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | marketing, agent | 無永久免費方案，提供 30 天全功能免費試用 | 99 | unknown | [official](https://www.agorapulse.com/pricing/) | 2026-11-05 |
+| [Agorapulse](https://ampm-aiops.com/tools/agorapulse/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | marketing, agent | 無永久免費方案，提供 30 天全功能免費試用 | 99 | unknown | [official](https://www.agorapulse.com/pricing/) | 2026-12-05 |
 | [Ahrefs](https://ampm-aiops.com/tools/ahrefs/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | marketing, search | Ahrefs Webmaster Tools ：僅限驗證擁有權的自有網站免費使用有限度的 Site Explorer 與 Site Audit 功能 | 29 | unknown | [official](https://ahrefs.com/pricing) | 2026-11-10 |
 | [AI21 Labs](https://ampm-aiops.com/tools/ai21-labs/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | api | 新註冊提供 US$10 美元試用額度，有效期為 3 個月，無需綁定信用卡 | — | unknown | [official](https://www.ai21.com/pricing/) | 2026-11-28 |
 | [aider](https://ampm-aiops.com/tools/aider/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | coding | 完全開源免費,無訂閱模式;使用本地模型零成本;API調用費用取決於選用的LLM提供商 | — | ✅ | [official](https://aider.chat/docs/faq.html) | 2026-11-27 |
-| [AirMusic](https://ampm-aiops.com/tools/airmusic/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | voice | 10 credits | 39.8 | ❌ | [official](https://airmusic.ai/pricing) | 2026-11-05 |
+| [AirMusic](https://ampm-aiops.com/tools/airmusic/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | voice | 10 credits | 39.8 | ❌ | [official](https://airmusic.ai/pricing) | 2026-12-05 |
 | [AiSDR](https://ampm-aiops.com/tools/aisdr/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | agent, marketing | 無永久免費方案 | 1.5 | unknown | [official](https://aisdr.com/pricing/) | 2026-11-22 |
 | [AIVA](https://ampm-aiops.com/tools/aiva/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | voice | Free 方案每月 3 次下載額度、單曲時長上限 3 分鐘，僅限非商業用途，且音樂版權歸 AIVA 所有、公開需標註署名 | 16.5 | unknown | [official](https://www.aiva.ai/pricing) | 2026-11-27 |
 | [Akiflow](https://ampm-aiops.com/tools/akiflow/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | productivity | 無永久免費方案，僅提供 7 天全功能免費試用 | 34 | unknown | [official](https://akiflow.com/pricing) | 2026-12-01 |
-| [Akool](https://ampm-aiops.com/tools/akool/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | video | Free 方案：100 點免費額度 | 12 | unknown | [official](https://akool.com/pricing) | 2026-11-05 |
+| [Akool](https://ampm-aiops.com/tools/akool/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) | video | Free 方案：100 點免費額度 | 12 | unknown | [official](https://akool.com/pricing) | 2026-12-05 |
 
 *Each name links back to the full record on our site (evidence, warnings, history). Showing 10 of 414 rows.*
 
@@ -91,7 +91,7 @@ Not included, by design: partner / referral tracking links, internal verificatio
 | | |
 | :--- | :--- |
 | Rows published | **179** (below public threshold, not exported: 13) |
-| Last verified (newest row) | **2026-12-02** |
+| Last verified (newest row) | **2026-12-05** |
 | Files | [`datasets/cards/cards_2026.json`](./datasets/cards/cards_2026.json) · [`datasets/cards/cards_2026.csv`](./datasets/cards/cards_2026.csv) · [`schema.json`](./datasets/cards/schema.json) |
 | Browse online | [money.ampm-aiops.com/](https://money.ampm-aiops.com/items/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) |
 | How rows are verified | [ampm-aiops.com/methodology/](https://ampm-aiops.com/methodology/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-tools-pricing) |
