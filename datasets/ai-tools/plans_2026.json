@@ -1,7 +1,7 @@
 {
  "dataset": "ai-tools-plans",
  "title": "AI Tools Pricing — plan level",
- "generated_at": "2026-12-05T17:37:49+08:00",
+ "generated_at": "2026-12-05T21:35:31+08:00",
  "source": "https://ampm-aiops.com",
  "methodology": "https://ampm-aiops.com/methodology/",
  "license": "CC BY-SA 4.0 — attribution required: AMPM-AIOPS 問問貓 (ampm-aiops.com)",
@@ -9872,7 +9872,7 @@
    "api_price_unit": null,
    "api_unit_price": null,
    "source_url": "https://higgsfield.ai/pricing",
-   "last_verified": "2026-11-05",
+   "last_verified": "2026-12-05",
    "verification": "tool_level",
    "tool_page": "https://ampm-aiops.com/tools/higgsfield/"
   },
@@ -11263,7 +11263,7 @@
    "annual_billing_price_as_listed": null,
    "annual_billing_price_unit": null,
    "annual_list_price_total": null,
-   "free_quota_summary": "最多 5 個專案、500MB 空間、註冊贈送 100 點單次 AI Token，輸出限制 800px  且僅限個人非商業用途",
+   "free_quota_summary": "最多 5 個專案、500MB 空間、註冊贈送 100 點單次 AI 額度，輸出限制 800px  且僅限個人非商業用途",
    "free_quota_summary_en": null,
    "free_quota_reset_period": null,
    "region": null,
@@ -17936,7 +17936,7 @@
    "api_price_unit": null,
    "api_unit_price": null,
    "source_url": "https://www.plaud.ai/pages/plaud-ai-plan-pricing",
-   "last_verified": "2026-11-05",
+   "last_verified": "2026-12-05",
    "verification": "tool_level",
    "tool_page": "https://ampm-aiops.com/tools/plaud/"
   },
@@ -21380,7 +21380,7 @@
    "api_price_unit": null,
    "api_unit_price": null,
    "source_url": "https://www.slazzer.com/pricing",
-   "last_verified": "2026-11-05",
+   "last_verified": "2026-12-05",
    "verification": "tool_level",
    "tool_page": "https://ampm-aiops.com/tools/slazzer/"
   },
