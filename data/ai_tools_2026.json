@@ -1,16 +1,16 @@
 {
  "dataset": "ai-tools",
  "title": "AI Tools Pricing & Free Tiers",
- "generated_at": "2026-12-02T09:20:48+08:00",
+ "generated_at": "2026-12-03T04:00:04+08:00",
  "source": "https://ampm-aiops.com",
  "methodology": "https://ampm-aiops.com/methodology/",
  "license": "CC BY-SA 4.0 — attribution required: AMPM-AIOPS 問問貓 (ampm-aiops.com)",
  "disclaimer": "Prices, fees and free-tier limits change without notice. Figures are snapshots as of each row's last_verified date — always confirm against the official page before relying on a figure.",
- "row_count": 396,
+ "row_count": 397,
  "excluded_below_threshold": 0,
  "threshold": "rows must have last_verified and an official source URL",
- "last_verified_max": "2026-12-01",
- "tool_count": 396,
+ "last_verified_max": "2026-12-02",
+ "tool_count": 397,
  "tools": [
   {
    "slug": "adobe-firefly",
@@ -3932,6 +3932,25 @@
    "source_url": "https://mistral.ai/pricing/",
    "tool_page": "https://ampm-aiops.com/tools/mistral/",
    "ampm_ref": "AMPM-a8ab235dde"
+  },
+  {
+   "slug": "mixpanel",
+   "name": "Mixpanel",
+   "vendor": "Mixpanel, Inc.",
+   "category": [
+    "productivity",
+    "agent"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "每月 100 萬次事件、無限席位、每月 10,000 次 Session Replays、每月 30 次 Spark AI 查詢、10 個 Feature Flags",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 140,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-02",
+   "source_url": "https://mixpanel.com/pricing/",
+   "tool_page": "https://ampm-aiops.com/tools/mixpanel/",
+   "ampm_ref": "AMPM-6edc12aae9"
   },
   {
    "slug": "modal",
