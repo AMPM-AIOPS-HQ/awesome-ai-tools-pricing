@@ -1,17 +1,35 @@
 {
  "dataset": "ai-tools",
  "title": "AI Tools Pricing & Free Tiers",
- "generated_at": "2026-12-06T04:00:05+08:00",
+ "generated_at": "2026-12-07T04:00:05+08:00",
  "source": "https://ampm-aiops.com",
  "methodology": "https://ampm-aiops.com/methodology/",
  "license": "CC BY-SA 4.0 — attribution required: AMPM-AIOPS 問問貓 (ampm-aiops.com)",
  "disclaimer": "Prices, fees and free-tier limits change without notice. Figures are snapshots as of each row's last_verified date — always confirm against the official page before relying on a figure.",
- "row_count": 414,
+ "row_count": 421,
  "excluded_below_threshold": 0,
  "threshold": "rows must have last_verified and an official source URL",
  "last_verified_max": "2026-12-06",
- "tool_count": 414,
+ "tool_count": 421,
  "tools": [
+  {
+   "slug": "10web",
+   "name": "10Web",
+   "vendor": "10Web Inc.",
+   "category": [
+    "appbuilder"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "Free 方案：提供 10Web 子網域、含 10Web 頁尾標誌、200 MB 空間、每月 1,000 次訪客限額，10Web Payments 抽成 7%",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 20,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-05",
+   "source_url": "https://10web.io/pricing-platform/",
+   "tool_page": "https://ampm-aiops.com/tools/10web/",
+   "ampm_ref": "AMPM-0b463c35a2"
+  },
   {
    "slug": "adobe-firefly",
    "name": "Adobe Firefly",
@@ -194,6 +212,24 @@
    "source_url": "https://akool.com/pricing",
    "tool_page": "https://ampm-aiops.com/tools/akool/",
    "ampm_ref": "AMPM-5f7d43966c"
+  },
+  {
+   "slug": "amadeus-code",
+   "name": "Amadeus Code",
+   "vendor": "Amadeus Code, Inc.",
+   "category": [
+    "voice"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "Free 方案：提供基礎音樂生成試聽，可個別單曲付費購買含版權證明的高音質 WAV 檔案，無包含每月免費高音質下載額度",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 9.99,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-06",
+   "source_url": "https://amadeuscode.com/en/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/amadeus-code/",
+   "ampm_ref": "AMPM-b353fa7e12"
   },
   {
    "slug": "amazon-q-developer",
@@ -1181,6 +1217,24 @@
    "ampm_ref": "AMPM-1710300d6f"
   },
   {
+   "slug": "cockatoo",
+   "name": "Cockatoo",
+   "vendor": "Cockatoo Inc.",
+   "category": [
+    "voice"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "免費版提供 V4-Flash 模式無限次全文轉錄，支援 36 種語言與 DOCX/PDF/SRT 導出；每週提供少量 V4-Pro 高精準預覽",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 15,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-05",
+   "source_url": "https://www.cockatoo.com/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/cockatoo/",
+   "ampm_ref": "AMPM-2d868961fd"
+  },
+  {
    "slug": "coderabbit",
    "name": "CodeRabbit",
    "vendor": "CodeRabbit",
@@ -1623,7 +1677,7 @@
    "cheapest_paid_usd_per_month": null,
    "cheapest_paid_twd_per_month": null,
    "commercial_use": true,
-   "last_verified": "2026-11-05",
+   "last_verified": "2026-12-06",
    "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
    "tool_page": "https://ampm-aiops.com/tools/deepseek/",
    "ampm_ref": "AMPM-4fbd518d5b"
@@ -3318,6 +3372,25 @@
    "source_url": "https://www.klaviyo.com/pricing",
    "tool_page": "https://ampm-aiops.com/tools/klaviyo/",
    "ampm_ref": "AMPM-e2b71876d9"
+  },
+  {
+   "slug": "klenty",
+   "name": "Klenty",
+   "vendor": "Klenty",
+   "category": [
+    "marketing",
+    "agent"
+   ],
+   "free_tier": false,
+   "free_tier_summary": "無永久免費方案",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 60,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-06",
+   "source_url": "https://www.klenty.com/sales-engagement-platform/pricing/",
+   "tool_page": "https://ampm-aiops.com/tools/klenty/",
+   "ampm_ref": "AMPM-494214e9c5"
   },
   {
    "slug": "kling",
@@ -5548,6 +5621,25 @@
    "ampm_ref": "AMPM-6fc4890f38"
   },
   {
+   "slug": "researchrabbit",
+   "name": "ResearchRabbit",
+   "vendor": "ResearchRabbit",
+   "category": [
+    "search",
+    "productivity"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "Free Forever：搜尋超過 3.1 億篇論文無限制、無上限文獻庫與收藏清單、單次搜尋支援最多 50 篇種子論文、7 天搜尋歷史、支援 Zotero/BibTeX 匯入匯出",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 12.5,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-06",
+   "source_url": "https://www.researchrabbit.ai/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/researchrabbit/",
+   "ampm_ref": "AMPM-74088e9e32"
+  },
+  {
    "slug": "resemble-ai",
    "name": "Resemble AI",
    "vendor": "Resemble AI",
@@ -6072,6 +6164,24 @@
    "ampm_ref": "AMPM-2eea76203a"
   },
   {
+   "slug": "slidesai",
+   "name": "SlidesAI",
+   "vendor": "SlidesAI.io (Anurag Bhagsain)",
+   "category": [
+    "productivity"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "Basic 免費方案每月給 200 點 AI 點數，支援基礎 Lite/Balanced 模型，每份簡報上限 2,500 字元輸入、最多 10 張投影片",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 12,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-06",
+   "source_url": "https://www.slidesai.io/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/slidesai/",
+   "ampm_ref": "AMPM-0dc080f831"
+  },
+  {
    "slug": "smartlead",
    "name": "Smartlead",
    "vendor": "Smartlead Inc.",
@@ -6536,6 +6646,25 @@
    "ampm_ref": "AMPM-13b99ca995"
   },
   {
+   "slug": "swipe-pages",
+   "name": "Swipe Pages",
+   "vendor": "Swipe Pages Inc.",
+   "category": [
+    "appbuilder",
+    "marketing"
+   ],
+   "free_tier": false,
+   "free_tier_summary": "無永久免費方案",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 19,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-06",
+   "source_url": "https://swipepages.com/pricing/",
+   "tool_page": "https://ampm-aiops.com/tools/swipe-pages/",
+   "ampm_ref": "AMPM-72b5e1826b"
+  },
+  {
    "slug": "synthesia",
    "name": "Synthesia",
    "vendor": "Synthesia",
@@ -6958,7 +7087,7 @@
    "cheapest_paid_usd_per_month": 54.99,
    "cheapest_paid_twd_per_month": null,
    "commercial_use": "unknown",
-   "last_verified": "2026-11-06",
+   "last_verified": "2026-12-06",
    "source_url": "https://updf.com/pricing-individuals/?source=website_updf&channel=SEO-EN-AI&currency=USD&language=en-US",
    "tool_page": "https://ampm-aiops.com/tools/updf-ai/",
    "ampm_ref": "AMPM-f0af7c40f1"
