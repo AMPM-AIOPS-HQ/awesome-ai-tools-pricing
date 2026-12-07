@@ -1,16 +1,16 @@
 {
  "dataset": "ai-tools",
  "title": "AI Tools Pricing & Free Tiers",
- "generated_at": "2026-12-07T04:00:05+08:00",
+ "generated_at": "2026-12-08T04:00:06+08:00",
  "source": "https://ampm-aiops.com",
  "methodology": "https://ampm-aiops.com/methodology/",
  "license": "CC BY-SA 4.0 — attribution required: AMPM-AIOPS 問問貓 (ampm-aiops.com)",
  "disclaimer": "Prices, fees and free-tier limits change without notice. Figures are snapshots as of each row's last_verified date — always confirm against the official page before relying on a figure.",
- "row_count": 421,
+ "row_count": 429,
  "excluded_below_threshold": 0,
  "threshold": "rows must have last_verified and an official source URL",
- "last_verified_max": "2026-12-06",
- "tool_count": 421,
+ "last_verified_max": "2026-12-07",
+ "tool_count": 429,
  "tools": [
   {
    "slug": "10web",
@@ -381,6 +381,25 @@
    "ampm_ref": "AMPM-09550b49a3"
   },
   {
+   "slug": "appsmith",
+   "name": "Appsmith",
+   "vendor": "Appsmith, Inc.",
+   "category": [
+    "appbuilder",
+    "coding"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "Free 雲端方案最多支援 5 位使用者、5 個 Workspaces、3 個 Git 專案庫、標準角色權限控制與社群支援；另有開源社群版可完全免費自託管且不限人數",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 15,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-07",
+   "source_url": "https://www.appsmith.com/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/appsmith/",
+   "ampm_ref": "AMPM-3f57460775"
+  },
+  {
    "slug": "appwrite",
    "name": "Appwrite",
    "vendor": "Appwrite",
@@ -435,6 +454,24 @@
    "source_url": "https://appy.ai/pricing",
    "tool_page": "https://ampm-aiops.com/tools/appy-ai/",
    "ampm_ref": "AMPM-a690b78ada"
+  },
+  {
+   "slug": "askcodi",
+   "name": "AskCodi",
+   "vendor": "Assistiv AI LTDA",
+   "category": [
+    "coding"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "每月 1,000,000 tokens，無每日限制，支援 1 個 App、1 個席次、同等存取 Builder 與 AI Gateway",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 29,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-07",
+   "source_url": "https://www.askcodi.com/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/askcodi/",
+   "ampm_ref": "AMPM-0052a6d9d9"
   },
   {
    "slug": "augment-code",
@@ -2480,6 +2517,25 @@
    "ampm_ref": "AMPM-9e4c5402d3"
   },
   {
+   "slug": "genei",
+   "name": "Genei",
+   "vendor": "Genei",
+   "category": [
+    "search",
+    "productivity"
+   ],
+   "free_tier": false,
+   "free_tier_summary": "無永久免費方案，提供 14 天全功能免費試用",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 13,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-07",
+   "source_url": "https://www.genei.io/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/genei/",
+   "ampm_ref": "AMPM-25de2bbe2d"
+  },
+  {
    "slug": "getresponse",
    "name": "GetResponse",
    "vendor": "GetResponse Sp. z o.o.",
@@ -2908,6 +2964,24 @@
    "source_url": "https://www.hemory.com/pricing",
    "tool_page": "https://ampm-aiops.com/tools/hemory/",
    "ampm_ref": "AMPM-70164460f9"
+  },
+  {
+   "slug": "heptabase",
+   "name": "Heptabase",
+   "vendor": "Hepta Platforms, Inc.",
+   "category": [
+    "productivity"
+   ],
+   "free_tier": false,
+   "free_tier_summary": "無永久免費方案",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 11.99,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-07",
+   "source_url": "https://heptabase.com/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/heptabase/",
+   "ampm_ref": "AMPM-f01c9f7da7"
   },
   {
    "slug": "heygen",
@@ -3726,6 +3800,24 @@
    "source_url": "https://listnr.ai/pricing",
    "tool_page": "https://ampm-aiops.com/tools/listnr/",
    "ampm_ref": "AMPM-287b4b62fe"
+  },
+  {
+   "slug": "litmaps",
+   "name": "Litmaps",
+   "vendor": "Litmap Limited",
+   "category": [
+    "search"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "基礎搜尋、最多 20 篇輸入論文、2 張地圖、每張地圖最多 100 篇文獻，新文獻每月摘要通報",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 12.5,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-07",
+   "source_url": "https://www.litmaps.com/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/litmaps/",
+   "ampm_ref": "AMPM-678730ba9c"
   },
   {
    "slug": "livedocs",
@@ -5267,6 +5359,25 @@
    "ampm_ref": "AMPM-da6f61a79e"
   },
   {
+   "slug": "promptlayer",
+   "name": "PromptLayer",
+   "vendor": "Magniv, Inc.",
+   "category": [
+    "coding",
+    "api"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "最多 5 位使用者、每月 2,500 次請求、1 個工作區、每月 250 次 Eval 單元格執行、資料集上限 10MB",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 49,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-07",
+   "source_url": "https://www.promptlayer.com/pricing/",
+   "tool_page": "https://ampm-aiops.com/tools/promptlayer/",
+   "ampm_ref": "AMPM-7c3086eecf"
+  },
+  {
    "slug": "prowritingaid",
    "name": "ProWritingAid",
    "vendor": "Orpheus Technology Ltd",
@@ -6721,6 +6832,25 @@
    "ampm_ref": "AMPM-307f258347"
   },
   {
+   "slug": "tango",
+   "name": "Tango",
+   "vendor": "Tango Technology, Inc.",
+   "category": [
+    "productivity",
+    "agent"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "最多 10 位使用者、團隊庫最多可保存 5 份共享工作流程，支援瀏覽器側錄與連結分享",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 20,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-07",
+   "source_url": "https://www.tango.ai/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/tango/",
+   "ampm_ref": "AMPM-14e40dea97"
+  },
+  {
    "slug": "taskade",
    "name": "Taskade",
    "vendor": "Taskade Inc.",
@@ -7068,7 +7198,7 @@
    "cheapest_paid_usd_per_month": 29,
    "cheapest_paid_twd_per_month": null,
    "commercial_use": "unknown",
-   "last_verified": "2026-11-05",
+   "last_verified": "2026-12-07",
    "source_url": "https://unbounce.com/pricing/",
    "tool_page": "https://ampm-aiops.com/tools/unbounce/",
    "ampm_ref": "AMPM-1073a261e8"
@@ -7091,6 +7221,24 @@
    "source_url": "https://updf.com/pricing-individuals/?source=website_updf&channel=SEO-EN-AI&currency=USD&language=en-US",
    "tool_page": "https://ampm-aiops.com/tools/updf-ai/",
    "ampm_ref": "AMPM-f0af7c40f1"
+  },
+  {
+   "slug": "upscayl",
+   "name": "Upscayl",
+   "vendor": "Upscayl. AI Corp",
+   "category": [
+    "image"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "本機桌面版100% 免費且開源，可無限次本機無損放大且無浮水印；雲端版提供 10 點免費試用額度",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 24.99,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-07",
+   "source_url": "https://upscayl.org/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/upscayl/",
+   "ampm_ref": "AMPM-ae5c71b762"
   },
   {
    "slug": "v0",
