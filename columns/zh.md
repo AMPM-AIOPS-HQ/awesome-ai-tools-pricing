@@ -1,6 +1,7 @@
 # 專欄（已上線）
 
 - 2026-12-07 [ChatGPT 免費 27K 令牌會斷句？升級到 54K 或 128K 讓長文不斷！](https://ampm-aiops.com/guides/chatgpt-scene-2026/)
+- 2026-12-07 [CapCut AI Pro 只要 US$9.99 就能開啟 4K、1 TB 雲端、每日 1200 點 AI 點數！值不值得？](https://ampm-aiops.com/guides/capcut-ai-howto-2026/)
 - 2026-12-04 [舊教學還在叫你免費註冊？Relevance AI 現在只剩 Pro 月繳 US$29 起，四步搭建多代理人工作流才不白跑](https://ampm-aiops.com/guides/relevance-ai-howto-2026/)
 - 2026-12-04 [問問貓編輯部：Fadr 免費版 10 分鐘上限，Plus 方案月付 US$10 可上傳 1 小時並下載無損 WAV，升級前請留意聲部數量限制](https://ampm-aiops.com/guides/fadr-howto-2026/)
 - 2026-12-04 [Pixlr 用 PayPal 訂了不能線上直接升級，Ultra 的 10,000 點數底下還有一套加購規則](https://ampm-aiops.com/guides/pixlr-review-2026/)

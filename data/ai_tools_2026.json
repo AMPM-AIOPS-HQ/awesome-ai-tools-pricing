@@ -1,16 +1,16 @@
 {
  "dataset": "ai-tools",
  "title": "AI Tools Pricing & Free Tiers",
- "generated_at": "2026-12-08T04:00:06+08:00",
+ "generated_at": "2026-12-09T04:00:05+08:00",
  "source": "https://ampm-aiops.com",
  "methodology": "https://ampm-aiops.com/methodology/",
  "license": "CC BY-SA 4.0 — attribution required: AMPM-AIOPS 問問貓 (ampm-aiops.com)",
  "disclaimer": "Prices, fees and free-tier limits change without notice. Figures are snapshots as of each row's last_verified date — always confirm against the official page before relying on a figure.",
- "row_count": 429,
+ "row_count": 437,
  "excluded_below_threshold": 0,
  "threshold": "rows must have last_verified and an official source URL",
- "last_verified_max": "2026-12-07",
- "tool_count": 429,
+ "last_verified_max": "2026-12-08",
+ "tool_count": 437,
  "tools": [
   {
    "slug": "10web",
@@ -642,6 +642,24 @@
    "ampm_ref": "AMPM-8cfaeb3d58"
   },
   {
+   "slug": "beekeeper-studio",
+   "name": "Beekeeper Studio",
+   "vendor": "Beekeeper Studio, Inc.",
+   "category": [
+    "coding"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "Community Edition 永久免費開源，支援 PostgreSQL、MySQL、SQLite、SQL Server、Redis 等常見資料庫，無連線數與分頁上限",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 18,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-08",
+   "source_url": "https://www.beekeeperstudio.io/pricing/",
+   "tool_page": "https://ampm-aiops.com/tools/beekeeper-studio/",
+   "ampm_ref": "AMPM-4c43029636"
+  },
+  {
    "slug": "befunky",
    "name": "BeFunky",
    "vendor": "BeFunky Inc.",
@@ -1066,6 +1084,24 @@
    "source_url": "https://www.trychroma.com/pricing",
    "tool_page": "https://ampm-aiops.com/tools/chroma-cloud/",
    "ampm_ref": "AMPM-027ee8c632"
+  },
+  {
+   "slug": "chronicle",
+   "name": "Chronicle",
+   "vendor": "ChronicleHQ Inc.",
+   "category": [
+    "productivity"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "最多建立 10 份簡報、專業級排版編輯工具、基本預設主題、可發布至網頁並匯出 PDF/社群尺寸、最多支援 3 位協同編輯者",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 15,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-08",
+   "source_url": "https://chroniclehq.com/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/chronicle/",
+   "ampm_ref": "AMPM-6b9d0d1e43"
   },
   {
    "slug": "circleback",
@@ -1590,6 +1626,25 @@
    "ampm_ref": "AMPM-902e28fb0c"
   },
   {
+   "slug": "customer-io",
+   "name": "Customer.io",
+   "vendor": "Customer.io",
+   "category": [
+    "marketing",
+    "agent"
+   ],
+   "free_tier": false,
+   "free_tier_summary": "",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 100,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-08",
+   "source_url": "https://customer.io/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/customer-io/",
+   "ampm_ref": "AMPM-a0f4f5307b"
+  },
+  {
    "slug": "dashworks",
    "name": "Dashworks",
    "vendor": "Dashworks (HubSpot)",
@@ -1864,6 +1919,25 @@
    "source_url": "https://dorik.com/pricing",
    "tool_page": "https://ampm-aiops.com/tools/dorik/",
    "ampm_ref": "AMPM-838b4feb9b"
+  },
+  {
+   "slug": "draftbit",
+   "name": "Draftbit",
+   "vendor": "Draftbit, Inc.",
+   "category": [
+    "appbuilder",
+    "coding"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "Free 方案：一次可建置 1 個開啟專案、贈送 5,000 點開通額度、每週支援自備金鑰 20 次 AI Agent 執行、發布至 draftbit.dev 網頁預覽",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 15,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-08",
+   "source_url": "https://draftbit.com/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/draftbit/",
+   "ampm_ref": "AMPM-904c5f89ef"
   },
   {
    "slug": "easy-peasy-ai",
@@ -2252,6 +2326,25 @@
    "source_url": "https://fireworks.ai/pricing",
    "tool_page": "https://ampm-aiops.com/tools/fireworks-ai/",
    "ampm_ref": "AMPM-1721c7e852"
+  },
+  {
+   "slug": "fish-audio",
+   "name": "Fish Audio",
+   "vendor": "Fish Audio Inc.",
+   "category": [
+    "voice",
+    "api"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "Free 方案每月贈送 8,000 點，單次上限 500 字元，提供 3 個公開語音槽位，僅供個人非商業用途",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 15,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-08",
+   "source_url": "https://fish.audio/plan/",
+   "tool_page": "https://ampm-aiops.com/tools/fish-audio/",
+   "ampm_ref": "AMPM-fa6a1e5888"
   },
   {
    "slug": "flagsmith",
@@ -3220,7 +3313,7 @@
    "cheapest_paid_usd_per_month": 99.0,
    "cheapest_paid_twd_per_month": null,
    "commercial_use": "unknown",
-   "last_verified": "2026-11-05",
+   "last_verified": "2026-12-08",
    "source_url": "https://instapage.com/plans",
    "tool_page": "https://ampm-aiops.com/tools/instapage/",
    "ampm_ref": "AMPM-969253cb03"
@@ -3298,6 +3391,24 @@
    "source_url": "https://jenni.ai/pricing",
    "tool_page": "https://ampm-aiops.com/tools/jenni-ai/",
    "ampm_ref": "AMPM-e27da4d7c7"
+  },
+  {
+   "slug": "jimdo",
+   "name": "Jimdo",
+   "vendor": "Jimdo GmbH",
+   "category": [
+    "appbuilder"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "Play 免費方案：提供 .jimdosite.com 子網域、500MB 儲存空間、2GB 頻寬與最多 5 頁子頁面，含 Jimdo 品牌廣告",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 12,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-08",
+   "source_url": "https://www.jimdo.com/pricing/",
+   "tool_page": "https://ampm-aiops.com/tools/jimdo/",
+   "ampm_ref": "AMPM-972868cc0a"
   },
   {
    "slug": "kagi",
@@ -5359,6 +5470,25 @@
    "ampm_ref": "AMPM-da6f61a79e"
   },
   {
+   "slug": "prodia",
+   "name": "Prodia",
+   "vendor": "Prodia Inc.",
+   "category": [
+    "api",
+    "image"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "註冊新帳號提供免費 API 測試額度，模型試用無固定免費配額，產生正式金鑰需啟用帳號",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": null,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-08",
+   "source_url": "https://docs.prodia.com/reference/pricing/",
+   "tool_page": "https://ampm-aiops.com/tools/prodia/",
+   "ampm_ref": "AMPM-9632cff72b"
+  },
+  {
    "slug": "promptlayer",
    "name": "PromptLayer",
    "vendor": "Magniv, Inc.",
@@ -7086,7 +7216,7 @@
    "cheapest_paid_usd_per_month": 20.0,
    "cheapest_paid_twd_per_month": null,
    "commercial_use": true,
-   "last_verified": "2026-11-08",
+   "last_verified": "2026-12-08",
    "source_url": "https://www.trae.ai/pricing",
    "tool_page": "https://ampm-aiops.com/tools/trae/",
    "ampm_ref": "AMPM-59792984c2"
@@ -7699,6 +7829,24 @@
    "source_url": "https://whacka.app",
    "tool_page": "https://ampm-aiops.com/tools/whacka/",
    "ampm_ref": "AMPM-78a5b83925"
+  },
+  {
+   "slug": "whimsical",
+   "name": "Whimsical",
+   "vendor": "Whimsical Inc.",
+   "category": [
+    "productivity"
+   ],
+   "free_tier": true,
+   "free_tier_summary": "每月最多新增 50 個白板物件與 50 個文件區塊、每位成員 10 點 AI 額度、7 天版本歷史、匯出帶有浮水印",
+   "free_tier_summary_en": null,
+   "cheapest_paid_usd_per_month": 12,
+   "cheapest_paid_twd_per_month": null,
+   "commercial_use": "unknown",
+   "last_verified": "2026-12-08",
+   "source_url": "https://whimsical.com/pricing",
+   "tool_page": "https://ampm-aiops.com/tools/whimsical/",
+   "ampm_ref": "AMPM-211d6f76c1"
   },
   {
    "slug": "whisper-memos",
